@@ -8,6 +8,7 @@ Welcome to the cmlang wiki!
 3. 实现llvm bc格式文件生成
 4. 实现lib/so和执行文件的生成
 5. 完善外部库的调用
-6. 实现语言自举
-7. 制作独立扩展库
-8. 实现fastcgi接口
+6. 实现多平台使用
+7. 实现语言自举
+8. 制作独立扩展库
+9. 实现fastcgi接口
