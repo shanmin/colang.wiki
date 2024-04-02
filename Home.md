@@ -1,4 +1,4 @@
-Welcome to the cmlang wiki!
+Welcome to the colang wiki!
 
 每种编程语言都有自己的优缺点，所以想是否可以自己设计一种编程语言，把自己认为的优点都集合进来？虽然有些天方夜谭，但是总需要自己尝试一下，所以有了现在这个项目。  
   
